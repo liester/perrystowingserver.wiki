@@ -1,4 +1,4 @@
-//This is Andy's request and questions after his first impression of the application.  These will be loaded up in the //kanban board and worked.
+//This is Andy's request and questions after his first impression of the application.  These will be loaded up in the kanban board and worked.
 
 Questions, Comments, Concerns
 
